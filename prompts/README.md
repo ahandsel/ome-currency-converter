@@ -18,6 +18,7 @@ To use a prompt, reference the prompt's file path in the AI interface (VS Code e
 
 | Prompt                                     | Description                                                                                                                                                              |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [brainstorm.prompt.md][]                   | Brainstorm a product idea, problem space, or strategic question with a sharp thinking partner.                                                                           |
 | [build-webapp-orchestrator.prompt.md][]    | Build the Nuxt webapp one roadmap phase at a time by delegating scoped subtasks to tailored subagents, with verification gates and maintainer checkpoints.               |
 | [csv-lint.prompt.md][]                     | Lint CSV files with minimal quoting and consistent formatting.                                                                                                           |
 | [csv-to-md.prompt.md][]                    | Convert CSV tables into Markdown tables.                                                                                                                                 |
@@ -36,6 +37,7 @@ To use a prompt, reference the prompt's file path in the AI interface (VS Code e
 | [ux-check-csv.prompt.md][]                 | Proofread and edit UX copy in a CSV file.                                                                                                                                |
 | [ux-check-md.prompt.md][]                  | Proofread and edit UX copy in a Markdown table.                                                                                                                          |
 
+[brainstorm.prompt.md]: brainstorm.prompt.md
 [build-webapp-orchestrator.prompt.md]: build-webapp-orchestrator.prompt.md
 [csv-lint.prompt.md]: csv-lint.prompt.md
 [csv-to-md.prompt.md]: csv-to-md.prompt.md
