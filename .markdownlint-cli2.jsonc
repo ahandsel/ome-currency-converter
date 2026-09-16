@@ -81,8 +81,10 @@
   "globs": ["**/*.md"],
 
   // Vendored content from upstream plugins/repos - keep pristine for re-sync.
-  // Covers both the canonical copy under skills/ and the auto-mirrored copy under .claude/skills/.
+  // Skip Claude Code symlink mirrors so markdownlint --fix does not rewrite the same files twice.
   "ignores": [
+    ".claude/commands/**",
+    ".claude/skills/**",
     // All figma-* skills are vendored from the official Figma plugin.
   ],
 
