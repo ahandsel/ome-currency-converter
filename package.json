@@ -67,7 +67,7 @@
     "sh-syntax": "^0.6.0",
     "vitest": "^5.0.0"
   },
-  "packageManager": "pnpm@11.8.0",
+  "packageManager": "pnpm@12.20.0",
   "engines": {
     "node": ">=24",
     "pnpm": ">=11"
@@ -80,7 +80,8 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "onFail": "error"
+      "version": "12.20.0",
+      "onFail": "download"
     }
   }
 }
